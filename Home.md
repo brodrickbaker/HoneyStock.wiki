@@ -46,7 +46,7 @@ All endpoints involving creating, updating, or deleting require authentication.
 - **Body:**
   ```json
   { "message": "Authentication required" }
-```
+  ```
 ## Endpoints Requiring Proper Authorization
 Endpoints where a logged-in user does not have permission to modify or view another user’s portfolio.
 **Error Response:**
@@ -55,6 +55,6 @@ Endpoints where a logged-in user does not have permission to modify or view anot
 - **Body:**
   ```json
   { "message": "Forbidden" }
-```
+  ```
 ## User Posts
 
