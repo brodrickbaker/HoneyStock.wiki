@@ -36,6 +36,10 @@ https://nba-apidocumentation.knowledgeowl.com/help
 -	Users should be able to remove a ‘like’
 -	Users should be able to see how many ‘likes’ a player has. 
 
+# Frontend Routes
+## `/`
+
+
 # Backend Routes
 ## Endpoints Requiring Authentication
 All endpoints involving creating, updating, or deleting require authentication.
