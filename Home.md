@@ -11,13 +11,18 @@ https://nba-apidocumentation.knowledgeowl.com/help
 -	I should be able to select a year from the past 5 years to display the stats from that season.
 -	I should be able to click the category name and be taken to a page for that category which shows the top 25 players in that category with more details.
 -	From the home page or the category page I should be able to click on a player and be taken to the individual player’s page.
+- I should be able to search for a player by name
+
 ## Logged in user
--	As a logged in user I should be able to create a post on a player’s page or reply to an existing post.
--	I should be able to like a player.
--	I should be able to go to my profile page.
--	I should see my top 5 players list.
--	I should be ale to see my posts.  
--	I should be able to add and remove players from my top 5 list.
+- Player Page 
+ - As a logged in user I should be able to create a post on a player’s page or reply to an existing post.
+ - I should be able to like a player.
+- Profile Page
+ - As a logged in user I should be able to go to my profile page.
+ - I should see my top 5 players list.
+ - I should be able to see my posts.  
+ - I should be able to add and remove players from my top 5 list.
+ - Clicking on a post should take me to the corresponding player's page.
 
 # Feature list
 ## Full CRUD
@@ -34,11 +39,22 @@ https://nba-apidocumentation.knowledgeowl.com/help
 ### Player likes
 -	Users should be able to add a ‘like’ to a player
 -	Users should be able to remove a ‘like’
--	Users should be able to see how many ‘likes’ a player has. 
+-	Users should be able to see how many ‘likes’ a player has.
+### Player Search
+-  Users should be able to search for a player by name
 
-# Frontend Routes
-## `/`
-
+# Frontend Layout/Routes
+## Home Page `/`
+- Contains Nav bar with login/logout and signup options
+- Contains selected categories with top 5 ranked players from previous season
+- Contains player search
+## User Profile Page `/current`
+- Contains users top 5 list
+- Displays all user posts
+## Player Page /players/:playerId
+- Displays stats of selected player
+- Displays number of likes player has
+- Displays user posts
 
 # Backend Routes
 ## Endpoints Requiring Authentication
