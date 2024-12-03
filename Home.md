@@ -51,7 +51,7 @@ https://nba-apidocumentation.knowledgeowl.com/help
 ## User Profile Page `/current`
 - Contains users top 5 list
 - Displays all user posts
-## Player Page /players/:playerId
+## Player Page `/players/:playerId`
 - Displays stats of selected player
 - Displays number of likes player has
 - Displays user posts
